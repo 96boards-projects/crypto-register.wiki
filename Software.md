@@ -27,3 +27,9 @@ In order to run the application begin with installing the following packages :
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Run Application<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`python3 main.py`<br />
 
+
+## 1.3) Make an account
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Click on Register<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Enter your information<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) (Optional) The current app writes user info to a json file. If a database needs to be connected, then do it under /src/src/Login.py<br />
