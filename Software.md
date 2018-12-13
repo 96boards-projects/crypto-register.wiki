@@ -2,6 +2,6 @@
 
 In order to run the application begin with installing the following packages :
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Ensure that both python and python3 are both installed because some libraries only exist in python. 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Install thermal printer library 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) Install qr code library
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Ensure that both python and python3 are both installed because some libraries only exist in python. </br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Install thermal printer library </br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) Install qr code library </br>
