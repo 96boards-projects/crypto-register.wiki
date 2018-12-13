@@ -21,7 +21,7 @@ In order to run the application begin with installing the following packages :
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Clone the repository<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git clone https://github.com/96boards-projects/crypto-register.git`<br />
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Move to the current directory<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Move to the correct directory<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd src`<br />
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Run Application<br />
