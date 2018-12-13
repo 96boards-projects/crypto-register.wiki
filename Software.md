@@ -16,5 +16,14 @@ In order to run the application begin with installing the following packages :
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.) Install bitcoin library for algorithms for TronAPI <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pip3 install python-bitcoinlib`<br />
 
+## 1.2) Running the Application
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Clone the repository<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git clone https://github.com/96boards-projects/crypto-register.git`<br />
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Move to the current directory<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd src`<br />
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Run Application<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`python3 main.py`<br />
 
