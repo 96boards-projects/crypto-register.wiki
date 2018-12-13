@@ -18,7 +18,7 @@ In order to run the application begin with installing the following packages :
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.) Install CoinMarketCap library <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pip3 install coinmarketcap`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note that this is used to find the exchange rate and is not very quick. In order to change the API, find the function getTRXtoUSD() and replace that function with the new API. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note that this is used to find the exchange rate and is not very quick. In order to change the API, find the function getTRXtoUSD() and replace that function with the new API. The binance API is already in the sourcecode, replace "import CoinMarketCap" with "import Binance" in 
 
 ## 1.2) Running the Application
 
