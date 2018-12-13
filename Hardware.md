@@ -1,5 +1,3 @@
- Hardware
-
 ## 1.1) Hardware Requirements
 
 
