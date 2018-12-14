@@ -3,7 +3,7 @@
 ### 1. Update / Upgrade
 
 ```python3
-sudo atp-get update
+sudo apt-get update
 ```
 DO NOT DO THIS STEP if you are using latest Linaro Debian, it will make the OS unreachable!
 ```python3
@@ -36,7 +36,7 @@ sphinx0-build –E –W –b html . _build/html
 
 ### 5. Install python libraries
 ```python3
-sudo atp-get update
+sudo apt-get update
 ```
 ```python3
 pip3 install RPI.GPIO
@@ -57,37 +57,28 @@ pip install setup.py
 ```python
 pip install qrcode
 ```
+Note that this needs to be installed for python2.7 because it is used with a printer library that prints the QR Code is in python
+### 8. Install PyQt4 (UI Package)
+```
+sudo apt-get install python3-pyqt4
+```
 
-### 8. 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) Install qr code library <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pip install qrcode`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note that this needs to be installed for python2.7 because it is used with a printer library written in python
+### 8. Install Bitcoin Library
+```
+pip3 install python-bitcoinlib
+```
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.) Install PyQt (UI library) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`sudo apt-get install python3-pyqt4`<br />
+### 8. Install an Exchange API package 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.) Install bitcoin library for algorithms needed for TronAPI <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pip3 install python-bitcoinlib`<br />
+You can use binance if you have a API key and password or CoinMarketCap
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.) Install CoinMarketCap library <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pip3 install coinmarketcap`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note that this is used to find the exchange rate and is not very quick. In order to change the API, find the function getTRXtoUSD() and replace that function with the new API. The binance API is already in the sourcecode, replace "import CoinMarketCap" with "import Binance" in 
+For Binance 
+```
+pip3 install binance
+```
 
-## 1.2) Running the Application
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Clone the repository<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`git clone https://github.com/96boards-projects/crypto-register.git`<br />
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Move to the correct directory<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cd src`<br />
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Run Application<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`python3 main.py`<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note that this needs to be installed for python2.7 because it is used with a printer library written in python
-
-
-## 1.3) Make an account
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Click on Register<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Enter your information<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) (Optional) The current app writes user info to a json file. If a database needs to be connected, then do it under /src/src/Login.py<br />
+For CoinMarketCap
+```
+pip3 install coinmarketcap
+```
+Note that this is used to find the exchange rate and is not very quick. In order to change the API, find the function getTRXtoUSD() and replace that function with the new API. The binance API is already in the sourcecode, replace "import CoinMarketCap" with "import Binance" in src/src/Exchange.py
