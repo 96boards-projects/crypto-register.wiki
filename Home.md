@@ -5,4 +5,7 @@
 [Step 4 : Complete a sample transaction](https://github.com/96boards-projects/crypto-register/wiki/Step-4-:-Complete-a-sample-transaction)<br />
 [Step 5 : Connect LCD Screen](https://github.com/96boards-projects/crypto-register/wiki/Step-5-:-Connect-LCD-Screen)<br />
 
-## Overview
+## System Overview
+
+The following are instructions to setup a register that accepts TRX. The register is build upon a DragonBoard 410C that interfaces with a thermal printer and the Tron API. 
+
