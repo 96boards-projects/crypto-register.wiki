@@ -11,10 +11,10 @@ python3 main.py
 ```
 ## Creating a Wallet on TronScan (Only if you don't have an account already)
 ### 1. Go to [TronScan](https://tronscan.org/#/)
-### 1. Click on Open Wallet on the top corner. 
-### 1. Click on Create Wallet
-### 1. Enter a password
-### 1. Save the keystore file and your public/private addresses.
+### 2. Click on Open Wallet on the top corner. 
+### 3. Click on Create Wallet
+### 4. Enter a password
+### 5. Save the keystore file and your public/private addresses.
 
 ## Make an account
 
