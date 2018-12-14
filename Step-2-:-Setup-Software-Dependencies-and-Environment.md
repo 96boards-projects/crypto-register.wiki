@@ -1,5 +1,5 @@
 ## 1.1) OS Installation
-Flash an OS onto the DragonBoard. Follow these instructions https://www.96boards.org/documentation/consumer/dragonboard/dragonboard410c/installation/
+Flash an OS onto the DragonBoard. Follow these [instructions](https://www.96boards.org/documentation/consumer/dragonboard/dragonboard410c/installation/)
 
 ## 1.2) Software Installation
 
