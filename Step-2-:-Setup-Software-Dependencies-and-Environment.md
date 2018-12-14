@@ -5,10 +5,10 @@
 ```python3
 sudo apt-get update
 ```
-DO NOT DO THIS STEP if you are using latest Linaro Debian, it will make the OS unreachable!
 ```python3
 sudo apt-get upgrade
 ```
+DO NOT UPGRADE STEP if you are using latest Linaro Debian, it will make the OS unreachable!
 
 ### 2. Python AND Python3
 Ensure that both python and python3 are both installed because some libraries only exist in python. <br />
