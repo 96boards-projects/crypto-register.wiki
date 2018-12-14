@@ -9,3 +9,4 @@
 
 The following are instructions to setup a register that accepts TRX. The register is build upon a DragonBoard 410C that interfaces with a thermal printer and the Tron API. 
 
+[[https://github.com/96boards-projects/crypto-register/blob/master/images/Overview%20Diagram.jpg|alt=OverviewDiagram]]
