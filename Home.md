@@ -5,4 +5,4 @@
 [Step 4 : Complete a sample transaction](https://github.com/96boards-projects/crypto-register/wiki/Step-4-:-Complete-a-sample-transaction)<br />
 [Step 5 : Connect LCD Screen](https://github.com/96boards-projects/crypto-register/wiki/Step-5-:-Connect-LCD-Screen)<br />
 
-Welcome to the crypto-register wiki!
+## Overview
