@@ -1,4 +1,4 @@
-### Thermal Printer Setup
+## Thermal Printer Setup
   
 First, screw two wires (positive and negative) on to the Female DC power adaptor. Connect the positive port to the VH pin of the printer. Connect the ground to the GND pin. 
 
