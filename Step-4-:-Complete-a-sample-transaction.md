@@ -9,9 +9,17 @@ cd src
 ```
 python3 main.py
 ```
+## Creating a Wallet on TronScan (Only if you don't have an account already)
+### 1. Go to [TronScan](https://tronscan.org/#/)
+### 1. Click on Open Wallet on the top corner. 
+### 1. Click on Create Wallet
+### 1. Enter a password
+### 1. Save the keystore file and your public/private addresses.
 
-## 1.2) Make an account
+## Make an account
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Click on Register<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Enter your information<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) (Optional) The current app writes user info to a json file. If a database needs to be connected, then do it under /src/src/Login.py<br />
+### 1. Run Click on Register
+### 2. Enter your Username, Password and Tron Public Address and Register
+### 3. Now you should be able to login. 
+### 3. Once you login, you should see a screen that looks like this:
+### 4 (Optional) The current app writes user info to a json file. If a database needs to be connected, then do it under /src/src/Login.py<br />
