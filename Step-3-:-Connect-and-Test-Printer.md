@@ -21,7 +21,7 @@ IMPORTANT:
 - J1 on the PCB acts as a reset button. Just use a wire to short them when you want to use the button feature. 
 
 
-### Test Printing
+## Test Printing
 
 For adafruit mini thermal printer git, there are two holes(J1). The J1 holes work as a switch for this printer. You have to short those as you connect a wire into the holes. Version number and baudrate number is printed out on the test printing.
 
