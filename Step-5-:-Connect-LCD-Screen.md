@@ -1,6 +1,11 @@
 
 ### LCD Screen Setup
 
+Place the sensor Mezzanine on top, so it is fully covering the Dragonboard. Then connect the power adaptor on the Dragonboard to turn on.
+
+IMPORTANT:
+- DO NOT connect the Mezzanine while the Dragonboard is TURNED ON! It will short the circuit and break the board. 
+
 The LCD screens needs 3.3V, which is not supplied from the Dragonboard. (1.8V and 5V only) There are three ways to connect the LCD. First, use the 3.3V pins from the Mezzanine board to connect to the LCD screen. Second, use only 3.3V pin and Ground to use it for the reference for level shifter. Third, from the 5V of Dragonboard, simply create a voltage divider circuit to drop the voltage from 5V to 3.3V. 
 
 The first option would be the best choice. However, the team did not have enough time to do proper research on the sensor Mezzanine to have a full understanding of how to use the 3.3V signal pins. So, we decided to stick with second option. The third option does not establish a proper connection between the LCD and the board. It works for now, but might run into problems when the component is changed to something that requires more power. 
