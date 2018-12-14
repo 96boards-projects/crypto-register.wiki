@@ -37,57 +37,6 @@ Place the sensor Mezzanine on top, so it is fully covering the Dragonboard. Then
 IMPORTANT:
 - DO NOT connect the Mezzanine while the Dragonboard is TURNED ON! It will short the circuit and break the board. 
 
-
-## 2.2) Modules and Libraries
-
-### 1. Update / Upgrade
-
-```python3
-sudo atp-get update
-```
-```python3
-sudo apt-get upgrade
-```
-### 2. Circuitpython bundle
-
-```python3
-python3 –m venv .env
-sourse .env/bin/activarte
-pip install circuitpython-build-tools
-```
-
-### 3. Sphinx documendation
-```python3
-python3 –m venv .env
-sourse .env/bin/activarte
-pip install Sphinx-rtd-theme
-```
-
-After install, you have to activate this
-```python3
-cd docs
-sphinx0-build –E –W –b html . _build/html
-```
-
-### 4. Install python libraries
-```python3
-sudo atp-get update
-```
-```python3
-pip3 install RPI.GPIO
-```
-```python3
-pip3 install adafruit-blinka
-```
-
-### 5. Install thermal printer library
-```python3
-git clone https://github.com/adafruit/Adafruit_CircuitPython_Thermal_Printer.git
-```
-```python3
-pip install setup.py
-```
-
 ## 2.3) Printing
 
 ### Test Printing
