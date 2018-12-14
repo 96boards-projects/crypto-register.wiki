@@ -24,3 +24,5 @@ python3 main.py
 ### 3. Now you should be able to login. 
 ### 3. Once you login, you should see a screen that looks like this:
 ### 4 (Optional) The current app writes user info to a json file. If a database needs to be connected, then do it under /src/src/Login.py<br />
+
+## Add items to
