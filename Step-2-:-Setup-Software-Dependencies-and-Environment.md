@@ -5,10 +5,15 @@
 ```python3
 sudo atp-get update
 ```
+DO NOT DO THIS STEP if you are using latest Linaro Debian, it will make the OS unreachable!
 ```python3
 sudo apt-get upgrade
 ```
-### 2. Circuitpython bundle
+
+### 3. Python AND Python3
+Ensure that both python and python3 are both installed because some libraries only exist in python. <br />
+
+### 3. Circuitpython bundle
 
 ```python3
 python3 –m venv .env
@@ -16,7 +21,7 @@ sourse .env/bin/activarte
 pip install circuitpython-build-tools
 ```
 
-### 3. Sphinx documendation
+### 4. Sphinx documendation
 ```python3
 python3 –m venv .env
 sourse .env/bin/activarte
@@ -29,7 +34,7 @@ cd docs
 sphinx0-build –E –W –b html . _build/html
 ```
 
-### 4. Install python libraries
+### 5. Install python libraries
 ```python3
 sudo atp-get update
 ```
@@ -40,20 +45,20 @@ pip3 install RPI.GPIO
 pip3 install adafruit-blinka
 ```
 
-### 5. Install thermal printer library
+### 6. Install thermal printer library
 ```python3
 git clone https://github.com/adafruit/Adafruit_CircuitPython_Thermal_Printer.git
 ```
 ```python3
 pip install setup.py
 ```
+### 7. Install QRCode Library 
 
-In order to run the application begin with installing the following packages :
+```python
+pip install qrcode
+```
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Ensure that both python and python3 are both installed because some libraries only exist in python. <br />
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.) Install thermal printer library <br />
-
+### 8. 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.) Install qr code library <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pip install qrcode`<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note that this needs to be installed for python2.7 because it is used with a printer library written in python
