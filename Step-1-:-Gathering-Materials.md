@@ -1,5 +1,4 @@
-## 1.1) Hardware Requirements
-
+## Hardware Requirements
 
 ### Main Processor
 - 1 x Dragon Board 410C
