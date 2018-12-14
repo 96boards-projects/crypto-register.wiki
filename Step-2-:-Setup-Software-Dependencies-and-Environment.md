@@ -10,7 +10,7 @@ DO NOT DO THIS STEP if you are using latest Linaro Debian, it will make the OS u
 sudo apt-get upgrade
 ```
 
-### 3. Python AND Python3
+### 2. Python AND Python3
 Ensure that both python and python3 are both installed because some libraries only exist in python. <br />
 
 ### 3. Circuitpython bundle
@@ -63,12 +63,12 @@ Note that this needs to be installed for python2.7 because it is used with a pri
 sudo apt-get install python3-pyqt4
 ```
 
-### 8. Install Bitcoin Library
+### 9. Install Bitcoin Library
 ```
 pip3 install python-bitcoinlib
 ```
 
-### 8. Install an Exchange API package 
+### 10. Install an Exchange API package 
 
 You can use binance if you have a API key and password or CoinMarketCap
 
