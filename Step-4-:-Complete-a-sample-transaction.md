@@ -1,12 +1,11 @@
-## 1.1) Running the Application
+## Running the Application
 
 ### 1. Fork the repository
-### 2. Clone your repository
-### 3. Clone your repository and cd into it
+### 2. Clone your repository and cd into it
 ```
 cd src
 ```
-### 4. Run application
+### 3. Run application
 ```
 python3 main.py
 ```
