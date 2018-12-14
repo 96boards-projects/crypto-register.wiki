@@ -3,5 +3,6 @@
 [Step 2 : Setup Software Dependencies and Environment](https://github.com/96boards-projects/crypto-register/wiki/Step-2-:-Setup-Software-Dependencies-and-Environment)<br />
 [Step 3 : Connect and Test Printer](https://github.com/96boards-projects/crypto-register/wiki/Step-2-:-Setup-Software-Dependencies-and-Environment)<br />
 [Step 4 : Complete a sample transaction](https://github.com/96boards-projects/crypto-register/wiki/Step-4-:-Complete-a-sample-transaction)<br />
+[Step 5 : Connect LCD Screen](https://github.com/96boards-projects/crypto-register/wiki/Step-5-:-Connect-LCD-Screen)<br />
 
 Welcome to the crypto-register wiki!
