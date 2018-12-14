@@ -1,5 +1,53 @@
 ## 1.1) Software Installation
 
+### 1. Update / Upgrade
+
+```python3
+sudo atp-get update
+```
+```python3
+sudo apt-get upgrade
+```
+### 2. Circuitpython bundle
+
+```python3
+python3 –m venv .env
+sourse .env/bin/activarte
+pip install circuitpython-build-tools
+```
+
+### 3. Sphinx documendation
+```python3
+python3 –m venv .env
+sourse .env/bin/activarte
+pip install Sphinx-rtd-theme
+```
+
+After install, you have to activate this
+```python3
+cd docs
+sphinx0-build –E –W –b html . _build/html
+```
+
+### 4. Install python libraries
+```python3
+sudo atp-get update
+```
+```python3
+pip3 install RPI.GPIO
+```
+```python3
+pip3 install adafruit-blinka
+```
+
+### 5. Install thermal printer library
+```python3
+git clone https://github.com/adafruit/Adafruit_CircuitPython_Thermal_Printer.git
+```
+```python3
+pip install setup.py
+```
+
 In order to run the application begin with installing the following packages :
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.) Ensure that both python and python3 are both installed because some libraries only exist in python. <br />
