@@ -1,4 +1,4 @@
-## Hardware Requirements
+## Materials
 
 ### Main Processor
 - 1 x Dragon Board 410C
